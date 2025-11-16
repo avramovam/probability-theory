@@ -1,0 +1,32 @@
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Virtual environments
+env/
+venv/
+.venv/
+.env
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# System files
+.DS_Store
+Thumbs.db
